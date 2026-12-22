@@ -17,7 +17,7 @@ layers:
   - F
   - G
   - SCROLL
-  - '&mkp MB3'
+  - M CLICK
   - H
   - J
   - K
@@ -29,11 +29,11 @@ layers:
   - V
   - B
   - DEL
-  - '&caps_word'
+  - Cmd+Shift
   - N
   - M
-  - '&mkp MB1'
-  - '&mkp MB2'
+  - L CLICK
+  - R CLICK
   - {t: '-', h: LSHFT}
   - LGUI
   - ','
@@ -82,7 +82,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -120,14 +120,14 @@ layers:
   - {t: ▽, type: trans}
   - Alt+LEFT
   - Alt+RIGHT
-  - '&mkp MB1'
-  - '&mkp MB2'
-  - '&mkp MB3'
+  - L CLICK
+  - R CLICK
+  - M CLICK
   - LGUI
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - LCTRL
   - DEL
@@ -143,7 +143,7 @@ layers:
   - NEXT
   - MUTE
   - {h: BT CLR}
-  - '&sys_reset'
+  - RESET
   - F4
   - F5
   - F6
@@ -154,7 +154,7 @@ layers:
   - VOL UP
   - Gui+Sft+4
   - BRI UP
-  - {t: BT, h: '1'}
+  - BT 1
   - {t: ▽, type: trans}
   - F1
   - F2
@@ -166,7 +166,7 @@ layers:
   - Alt+RIGHT
   - BRI DN
   - Ctl+Gui+Sft+4
-  - {t: BT, h: '0'}
+  - BT 0
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -175,7 +175,7 @@ layers:
   - {t: ▽, type: trans}
   - LCTRL
   - {t: ▽, type: trans}
-  - {t: '&bootloader', type: held}
+  - BOOT
   MOUSE:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -208,9 +208,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&mkp MB1'
-  - '&mkp MB2'
-  - '&mkp MB3'
+  - L CLICK
+  - R CLICK
+  - M CLICK
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -236,7 +236,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}

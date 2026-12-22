@@ -13,3 +13,26 @@ parse_config:
       tap: "BT 0"
     "&bt_sel_m1":
       tap: "BT 1"
+    # Layer keys with a marker (macro &mkr_lN = &mo N + an invisible F21-F24 for roba-hud). These are
+    # also the hold side of &ltm1/2/3/5, so without the names they are drawn as "&mkr_lN".
+    "&mkr_l1":
+      tap: "SYMBOL"
+    "&mkr_l2":
+      tap: "NUM"
+    "&mkr_l3":
+      tap: "FUNC"
+    "&mkr_l5":
+      tap: "SCROLL"
+    # Held Cmd+Shift (Paco's clipboard history)
+    "&kp LG(LSHFT)":
+      tap: "Cmd+Shift"
+    "&mkp MB1":
+      tap: "L CLICK"
+    "&mkp MB2":
+      tap: "R CLICK"
+    "&mkp MB3":
+      tap: "M CLICK"
+    "&sys_reset":
+      tap: "RESET"
+    "&bootloader":
+      tap: "BOOT"
